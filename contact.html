@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Picturesque Digital</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <!-- Swup CDN -->
+    <script src="https://unpkg.com/swup@4/dist/Swup.umd.js"></script>
+</head>
+
+<body>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="brand">Picturesque <span>Digital</span></a>
+            <div class="hamburger">☰</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="packages.html" class="nav-link">Packages</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content Wrapper for Swup -->
+    <main id="swup" class="transition-fade">
+
+        <!-- Header -->
+        <header class="section text-center" style="padding-bottom: 20px;">
+            <div class="container">
+                <h1>Get In <span class="text-accent">Touch</span></h1>
+                <p class="text-muted">Tell us about your dream wedding.</p>
+            </div>
+        </header>
+
+        <!-- Contact Section -->
+        <section class="section">
+            <div class="container">
+                <div class="contact-wrapper">
+
+                    <!-- Form -->
+                    <div class="contact-form">
+                        <form id="enquiryForm">
+                            <div class="form-group">
+                                <label for="name">Name *</label>
+                                <input type="text" id="name" required placeholder="Your Name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" required placeholder="your@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone *</label>
+                                <input type="tel" id="phone" required placeholder="+91 98765 43210">
+                            </div>
+                            <div class="form-group">
+                                <label for="date">Event Date</label>
+                                <input type="date" id="date">
+                            </div>
+                            <div class="form-group">
+                                <label for="city">Event City</label>
+                                <input type="text" id="city" placeholder="e.g. Udaipur, Delhi">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5"
+                                    placeholder="Tell us more about your event..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Enquiry</button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div>
+                        <div
+                            style="background: var(--card-bg); padding: 40px; border: 1px solid var(--border-color); height: 100%;">
+                            <h3 style="margin-bottom: 30px;">Studio Info</h3>
+
+                            <div style="margin-bottom: 25px;">
+                                <h4 style="color: var(--accent-color); font-size: 1.1rem; margin-bottom: 10px;">Address
+                                </h4>
+                                <p class="text-muted">Picturesque Digital Studio<br>
+                                    12, Hauz Khas Village<br>
+                                    New Delhi, 110016</p>
+                            </div>
+
+                            <div style="margin-bottom: 25px;">
+                                <h4 style="color: var(--accent-color); font-size: 1.1rem; margin-bottom: 10px;">Contact
+                                </h4>
+                                <p class="text-muted">Phone: +91 98765 43210</p>
+                                <p class="text-muted">Email: hello@picturesque.com</p>
+                            </div>
+
+                            <div style="margin-bottom: 30px;">
+                                <h4 style="color: var(--accent-color); font-size: 1.1rem; margin-bottom: 10px;">Hours
+                                </h4>
+                                <p class="text-muted">Tue - Sun: 11:00 AM - 8:00 PM<br>
+                                    Mon: Closed</p>
+                            </div>
+
+                            <a href="https://wa.me/919876543210" target="_blank" class="btn btn-secondary"
+                                style="width: 100%; text-align: center; display: flex; align-items: center; justify-content: center; gap: 10px;">
+                                <span>Chat on WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Map (Placeholder) -->
+        <section class="section" style="padding-top: 0;">
+            <div class="container">
+                <div
+                    style="width: 100%; height: 400px; background: #222; display: flex; align-items: center; justify-content: center; color: #666; font-size: 1.5rem;">
+                    [ Google Map Embed Placeholder ]
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div>
+                        <h3>Picturesque Digital</h3>
+                        <p class="text-muted">Capturing moments that last a lifetime. Premium wedding photography for
+                            the modern couple.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-icon">IG</a>
+                            <a href="#" class="social-icon">FB</a>
+                            <a href="#" class="social-icon">YT</a>
+                        </div>
+                    </div>
+                    <div>
+                        <h3>Quick Links</h3>
+                        <ul style="line-height: 2;">
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="portfolio.html">Portfolio</a></li>
+                            <li><a href="packages.html">Packages</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Contact</h3>
+                        <p class="text-muted">New Delhi, India</p>
+                        <p class="text-muted">+91 98765 43210</p>
+                        <p class="text-muted">hello@picturesque.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Picturesque Digital. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

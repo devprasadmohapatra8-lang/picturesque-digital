@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Picturesque Digital</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <!-- Swup CDN -->
+    <script src="https://unpkg.com/swup@4/dist/Swup.umd.js"></script>
+</head>
+
+<body>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="brand">Picturesque <span>Digital</span></a>
+            <div class="hamburger">☰</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                <li><a href="packages.html" class="nav-link">Packages</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content Wrapper for Swup -->
+    <main id="swup" class="transition-fade">
+
+        <!-- Header -->
+        <header class="section text-center" style="padding-bottom: 20px;">
+            <div class="container">
+                <h1>Selected Works</h1>
+                <p class="text-muted">A curated collection of our finest moments.</p>
+            </div>
+        </header>
+
+        <!-- Filter Buttons -->
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="north">North Indian</button>
+                <button class="filter-btn" data-filter="south">South Indian</button>
+                <button class="filter-btn" data-filter="destination">Destination</button>
+                <button class="filter-btn" data-filter="candid">Candid</button>
+            </div>
+        </div>
+
+        <!-- Gallery Grid -->
+        <section class="section" style="padding-top: 20px;">
+            <div class="container">
+                <div class="gallery-grid">
+                    <!-- North Indian -->
+                    <div class="gallery-item" data-category="north">
+                        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+                            alt="Wedding">
+                        <div class="gallery-overlay">
+                            <h4>Royal Heritage</h4>
+                            <p>Udaipur</p>
+                        </div>
+                    </div>
+
+                    <!-- South Indian (Using placeholder closest match) -->
+                    <div class="gallery-item" data-category="south">
+                        <img src="https://images.unsplash.com/photo-1621621667797-e06afc217fb0?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+                            alt="Wedding">
+                        <div class="gallery-overlay">
+                            <h4>Temple Wedding</h4>
+                            <p>Chennai</p>
+                        </div>
+                    </div>
+
+                    <!-- Destination -->
+                    <div class="gallery-item" data-category="destination">
+                        <img src="https://images.unsplash.com/photo-1544078751-58fee2d8a03b?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+                            alt="Wedding">
+                        <div class="gallery-overlay">
+                            <h4>Beach Sunset</h4>
+                            <p>Goa</p>
+                        </div>
+                    </div>
+
+                    <!-- Candid -->
+                    <div class="gallery-item" data-category="candid">
+                        <img src="https://images.unsplash.com/photo-1511285560982-1351cdeb9821?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+                            alt="Wedding">
+                        <div class="gallery-overlay">
+                            <h4>Laughter & Joy</h4>
+                            <p>Mumbai</p>
+                        </div>
+                    </div>
+
+                    <!-- More items -->
+                    <div class="gallery-item" data-category="north">
+                        <img src="https://images.unsplash.com/photo-1595521785265-d0195e33d285?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+                            alt="Wedding">
+                        <div class="gallery-overlay">
+                            <h4>Baraat Swag</h4>
+                            <p>Delhi</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="destination">
+                        <img src="https://images.unsplash.com/photo-1605218427360-1207e7428864?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+                            alt="Wedding">
+                        <div class="gallery-overlay">
+                            <h4>Palace Night</h4>
+                            <p>Jaipur</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="candid">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+                            alt="Wedding">
+                        <div class="gallery-overlay">
+                            <h4>Haldi Fun</h4>
+                            <p>Pune</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="south">
+                        <img src="https://images.unsplash.com/photo-1566737236500-c8ac43014a67?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+                            alt="Wedding">
+                        <div class="gallery-overlay">
+                            <h4>Traditional Rituals</h4>
+                            <p>Kerala</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div>
+                        <h3>Picturesque Digital</h3>
+                        <p class="text-muted">Capturing moments that last a lifetime. Premium wedding photography for
+                            the modern couple.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-icon">IG</a>
+                            <a href="#" class="social-icon">FB</a>
+                            <a href="#" class="social-icon">YT</a>
+                        </div>
+                    </div>
+                    <div>
+                        <h3>Quick Links</h3>
+                        <ul style="line-height: 2;">
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="portfolio.html">Portfolio</a></li>
+                            <li><a href="packages.html">Packages</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Contact</h3>
+                        <p class="text-muted">New Delhi, India</p>
+                        <p class="text-muted">+91 98765 43210</p>
+                        <p class="text-muted">hello@picturesque.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Picturesque Digital. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
